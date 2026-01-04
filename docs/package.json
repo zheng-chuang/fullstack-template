@@ -1,0 +1,14 @@
+{
+  "name": "fullstack-template-docs",
+  "version": "1.0.0",
+  "description": "Fullstack Template 技术文档",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
